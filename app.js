@@ -11,14 +11,14 @@
   }
   function head(t) { return '<h2>' + t + '</h2>'; }
 
-  app.innerHTML = '<div class="wrap"><section class="who">' +
+  app.innerHTML = '<div class="wrap"><div class="profile"><section class="who">' +
     '<div class="avatar"><img src="' + D.hero + '" alt="' + full + '"></div>' +
     '<h1>' + full + '</h1><p>' + D.role + ' · ' + D.city + '</p></section>' +
     '<button class="btn" data-vcard><i class="ph ph-user-plus"></i>Save contact</button>' + socials() +
     '<div class="stats">' + D.stats.map(function (s) {
       var n = s[0] >= 1000 ? s[0] / 1000 + 'K+' : s[0] + '+';
       return '<div><b>' + n + '</b><span>' + s[1] + '</span></div>';
-    }).join('') + '</div>' +
+    }).join('') + '</div></div><div class="content">' +
 
     '<section>' + head('Gallery') + '<div class="swipe">' + D.gallery.map(function (g, i) {
       return '<button class="shot" data-photo="' + i + '"><img src="' + g[0] + '" alt="' + g[1] + '" loading="lazy"><span>' + g[1] + '</span></button>';
@@ -51,7 +51,7 @@
 
     '<footer class="foot"><p>' + D.line + '</p>' + socials() +
       '<button class="link" data-vcard><i class="ph ph-user-plus"></i>Add to contacts</button>' +
-      '<small>2026 · powered by S.E.E.D</small></footer></div>';
+      '<small>2026 · powered by S.E.E.D</small></footer></div></div>';
 
   /* ---------- panel, photo viewer, toast ---------- */
   var sheet = document.getElementById('sheet'), sheetBody = document.getElementById('sheetBody'), sheetTitle = document.getElementById('sheetTitle');
