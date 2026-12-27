@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Melat Dawit — Content Creator</title>
+  <meta name="description" content="Melat Dawit, digital content creator in Addis Ababa. Beauty, fashion and collaborations." />
+  <meta name="theme-color" content="#f6f1ea" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="styles.css?v=17" />
+</head>
+<body>
+  <header class="top">
+    <button class="ib" id="themeBtn" aria-label="Choose a colour theme"><i class="ph ph-palette"></i></button>
+    <button class="ib" id="shareBtn" aria-label="Share"><i class="ph ph-share-network"></i></button>
+  </header>
+  <main id="app"></main>
+
+  <div class="sheet-wrap" id="sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-h"><b id="sheetTitle"></b><button class="ib" data-close aria-label="Close"><i class="ph ph-x"></i></button></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <div class="light" id="light" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="ib lx" data-close aria-label="Close"><i class="ph ph-x"></i></button>
+    <button class="ib lp" data-step="-1" aria-label="Previous photo"><i class="ph ph-caret-left"></i></button>
+    <figure><img id="lightImg" alt="" /><figcaption id="lightCap"></figcaption></figure>
+    <button class="ib ln" data-step="1" aria-label="Next photo"><i class="ph ph-caret-right"></i></button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js?v=17"></script>
+  <script src="app.js?v=17"></script>
+</body>
+</html>
